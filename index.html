@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>ASCII Art Page</title>
+  </head>
+
+  <body>
+    <form action="/ascii-art" method="post">
+      <textarea name="text" placeholder="Enter text"></textarea>
+
+      <select name="banner">
+        <option value="shadow">shadow</option>
+        <option value="thinkertoy">thinkertoy</option>
+        <option value="standard">standard</option>
+      </select>
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <pre>{{.Result}}</pre>
+  </body>
+</html>
